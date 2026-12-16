@@ -1,0 +1,9 @@
+# Generated output
+output_images/
+*.pdf
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
